@@ -1,11 +1,11 @@
 {
   "summary": {
-    "collected_at": "2026-11-29T07:36:58+00:00",
-    "total_raw_records": 59,
+    "collected_at": "2026-11-29T20:39:17+00:00",
+    "total_raw_records": 58,
     "sources": {
       "priority_journals": {
         "status": "ok",
-        "count": 8
+        "count": 7
       },
       "europe_pmc": {
         "status": "ok",
@@ -32,28 +32,33 @@
         "count": 10
       }
     },
-    "deduplicated_count": 53,
+    "deduplicated_count": 52,
     "duplicates_skipped": 6,
-    "non_biological_filtered": 10,
+    "non_biological_filtered": 12,
     "stale_or_invalid_date_filtered": 0,
-    "ready_candidates_count": 43
+    "ready_candidates_count": 40
   },
   "candidates": [
     {
-      "title": "SMART database for stress metabolite analysis and research",
-      "abstract": "Abstract Psychological stress is a major risk factor for a wide range of mental and physical disorders, and metabolic responses to stress are often investigated in diverse models, species, and tissues. Metabolites provide sensitive indicators of physiological states, making metabolomic profiling a powerful approach to investigate stress-related biological processes. To address the fragmented evidence base, here we present the Stress Metabolite Analysis and Research Tool, a manually curated database consolidating published data on stress-related metabolite changes. This resource contains 6,175 metabolite entries from 545 eligible studies identified among 1,110 screened publications, with annotations including species, stress models, sample sources, analytical methods, and directions of change. Most entries derive from studies in rats and mice, with alterations most frequently reported in the brain, blood, and feces. The database provides an interactive web platform for querying reported stress-associated metabolite changes across biological contexts, offering a centralized resource for evidence exploration and hypothesis generation.",
+      "title": "Range‐Wide Phylogeographic Analyses of Leopards ( Panthera pardus ) Reveal African Mito‐Nuclear Discordance and Previously Unrecognized Diversity",
+      "abstract": "ABSTRACT Leopards, as the most widely distributed felids, remain phylogeographically understudied due to sampling gaps across their vast range distribution. In this study, we assembled the most comprehensive genomic dataset to date, spanning all eight subspecies ( n = 197 from archival tissues, field collections and published data). Mitochondrial genomes (16,724 bp) resolve seven described and recognized Asian subspecies plus three African haplogroups (West, Central and South), while nuclear genomes reveal admixtures with weak structure ( F ST",
       "authors": [
-        "Xiange Zhong",
-        "Qingzhen Wei",
-        "Jiucun Wang",
-        "Jingjing Xia",
-        "Lianyi Han"
+        "Danielle Del Castillo",
+        "Corey Anco",
+        "Seth W. Cunningham",
+        "Alexis Neffinger",
+        "Faruk Mamugy",
+        "Arame Ndiaye",
+        "Hana Raza",
+        "Kamta Tchoffo Roméo Omer",
+        "Evon R. Hekkala",
+        "Laura D. Bertola"
       ],
-      "journal": "Communications Biology",
+      "journal": "Ecology and Evolution",
       "published_date": "2026-11-29",
-      "source_url": "https://doi.org/10.1038/s42003-026-11318-1",
+      "source_url": "https://doi.org/10.1002/ece3.74442",
       "source_adapter": "crossref",
-      "doi": "10.1038/s42003-026-11318-1",
+      "doi": "10.1002/ece3.74442",
       "pmid": null,
       "pmcid": null,
       "research_type": "original-research",
@@ -61,65 +66,62 @@
       "publication_status": "peer-reviewed",
       "license": "CC BY 4.0",
       "is_open_access": true,
-      "category": "biomedical-science",
-      "study_model": "animal",
+      "category": "genetics-genomics",
+      "study_model": "multi-study",
       "is_biological": true,
       "allow_media_reuse": true,
       "article_body_excerpt": "",
       "provenance": {
         "source": "Crossref",
-        "license_url": "https://creativecommons.org/licenses/by/4.0"
+        "license_url": "http://creativecommons.org/licenses/by/4.0/"
       }
     },
     {
-      "title": "TRANSITIONING Passiflora foetida L. FROM WILD VINE TO CULTIVATED CROP: AN AGRONOMIC AND BREEDING REVIEW",
-      "abstract": "Passiflora foetida L. (locally known as rambusa) is an underutilized wild climbing vine with promising nutritional and functional fruit attributes, yet its transition into an organized horticultural crop remains constrained by fragmented agronomic and genetic evidence. This study conducted a structured scoping and critical synthesis guided by PRISMA-ScR and Population–Concept–Context (PCC) frameworks across peer-reviewed literature published between January 2021 and November 2026, supplemented by foundational fruit-quality benchmarks, to evaluate the domestication readiness of P. foetida. Empirical evidence confirms that mature fruits possess a high edible fraction (62.73 to 89.85%) enriched with balanced glucose and fructose, organic acids, essential amino acids, minerals, and polyphenolic antioxidants, while nursery studies validate propagation via seed pretreatments, auxin-treated stem cuttings, and in vitro tissue culture. Furthermore, chromosome-scale genomic assemblies, cytogenetic differentiation, and stylar curvature studies provide essential tools for taxonomic authentication and pollination management. However, existing literature does not yet establish superior Indonesian accessions, validated planting densities, trellis architectures, or multi-season yield stability. Consequently, rambusa is not yet ready for immediate commercial deployment based solely on propagation feasibility or vegetative extract bioactivity. Future research should implement a stage-gated breeding program beginning with documented exploration of wild Indonesian populations and replicated common-garden characterization, followed by standardized clonal propagation, multi-environment agronomic trials, and ecological safety monitoring.",
+      "title": "Combining Radio Telemetry, IoT ‐Based Telemetry, Capture–Mark–Recapture, and Citizen Science to Study Movement Ecology in the Swallowtail Butterfly Papilio machaon",
+      "abstract": "ABSTRACT Understanding insect movement is fundamental to ecology and biodiversity conservation, yet direct observations of dispersal remain challenging because insects are small, highly mobile, and difficult to track. Although capture–mark–recapture (CMR), radio telemetry, and citizen science are increasingly used to investigate insect movements, their complementary strengths and limitations have rarely been examined together within a single study. Here, we combine CMR, citizen science, conventional radio telemetry, and Internet of Things (IoT)‐based telemetry to investigate complementary aspects of butterfly movement ecology, using the swallowtail butterfly Papilio machaon as a model species. We combined CMR, a citizen‐science reporting campaign, battery‐powered NanoPin telemetry, and solar‐powered IoT‐based BlūMorpho telemetry to investigate a hilltopping population near Rottenburg, southwestern Germany. We additionally evaluated how filtering BlūMorpho detections according to a manufacturer‐provided location reliability score influenced movement estimates. CMR provided estimates of population size, minimum longevity, and local movements. Citizen science documented a butterfly moving at least 65.9 km within 12 days, representing, to our knowledge, the longest published dispersal distance for P. machaon . NanoPin telemetry reconstructed high‐resolution movement trajectories over short periods. BlūMorpho telemetry enabled repeated detections over several weeks, revealing prolonged hilltop fidelity, habitat use, and cumulative movement distances exceeding 60 km. Estimated movement distances were highly sensitive to the confidence threshold. Habitat associations showed similar directions across thresholds, although estimates for several habitat classes remained imprecise. Our results demonstrate that no single method captures the full complexity of butterfly movement ecology. Instead, CMR, citizen science, conventional radio telemetry, and IoT‐based telemetry provide complementary ecological information, contributing mainly to estimates of population size and minimum longevity, high‐resolution movement behavior, habitat use, site fidelity, and long‐distance dispersal. In addition, the biological plausibility of confidence thresholds provides a practical framework for filtering and interpreting crowd‐sourced telemetry data, facilitating the application of this emerging technology in insect movement studies.",
       "authors": [
-        "Ni Nyoman Ari Mayadewi",
-        "I Nyoman Rai",
-        "Made Putri Pramesti Rahayu"
+        "Thomas K. Gottschalk",
+        "Heiko Hinneberg",
+        "Simon Heitzler"
       ],
-      "journal": "Magna Scientia Advanced Biology and Pharmacy",
+      "journal": "Ecology and Evolution",
       "published_date": "2026-11-29",
-      "source_url": "https://doi.org/10.30574/msabp.2026.19.2.0084",
+      "source_url": "https://doi.org/10.1002/ece3.74819",
       "source_adapter": "crossref",
-      "doi": "10.30574/msabp.2026.19.2.0084",
+      "doi": "10.1002/ece3.74819",
       "pmid": null,
       "pmcid": null,
       "research_type": "original-research",
       "peer_reviewed": true,
       "publication_status": "peer-reviewed",
-      "license": "CC BY-SA 4.0",
+      "license": "CC BY 4.0",
       "is_open_access": true,
-      "category": "botany",
-      "study_model": "in-vitro",
+      "category": "environment-biodiversity",
+      "study_model": "multi-study",
       "is_biological": true,
       "allow_media_reuse": true,
       "article_body_excerpt": "",
       "provenance": {
         "source": "Crossref",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "license_url": "http://creativecommons.org/licenses/by/4.0/"
       }
     },
     {
-      "title": "Tumor-associated multi-kingdom microbiome in oral squamous cell carcinoma: mechanisms, biomarkers, and translational opportunities",
-      "abstract": "Abstract Background Oral squamous cell carcinoma remains a major global health challenge because of late diagnosis and limited prognostic tools. Increasing evidence suggests that tumor-associated oral dysbiosis is not merely a passive correlate of disease but may contribute to carcinogenesis and tumor progression. Main body This review integrates current evidence across bacterial, fungal, and viral communities to provide a multi-kingdom framework for understanding microbiome–tumor interactions in oral squamous cell carcinoma. Bacterial pathobionts, including Porphyromonas gingivalis , Fusobacterium nucleatum , Streptococcus mutans , Peptostreptococcus stomatis , and Treponema denticola , together with Candida spp. and oncogenic viruses such as human papillomavirus and Epstein–Barr virus, converge on shared pathways involving chronic inflammatory signaling, immune evasion, epithelial–mesenchymal transition, macrophage polarization, and metabolic reprogramming. Cross-kingdom interactions may further shape tumor ecology and contribute to inter-study heterogeneity. Translational studies have identified candidate salivary and tissue microbial signatures supported by cross-cohort analyses and independent observational cohorts, while emerging therapeutic approaches include bacteriocins such as nisin, probiotics, engineered microbes, and bacteriophage-based strategies. Conclusion The oral microbiome represents a biologically plausible modifier of oral squamous cell carcinoma pathobiology and a potential source of diagnostic biomarkers and adjunctive therapeutic targets. Standardized multi-omics workflows, rigorous control of confounders, and prospective multicenter validation are essential to distinguish association from causality and translate microbiome research into clinically actionable tools.",
+      "title": "Microbial Power: Unleashing the Tiny Global Engineers of Nature",
+      "abstract": "Abstract Microbes are mostly invisible but omnipresent and omnipotent tiny global engineers of nature. They are essential to balanced ecosystem functioning and are gaining increasing recognition for addressing global challenges in the environment, agriculture, public health, climate change, and sustainability, and for serving as the backbone of the circular bioeconomy. This review provides a brief overview of microbial power in different sectors, including biogeochemical cycling of materials, soil fertility and crop sustainability, environmental and public health, carbon footprint mitigation, and clean energy generation. The article also attempted to incorporate the history of microbiological development while providing an overview of the state-of-the-art developments in microbiology. Considering the slow growth of microbial physiology and related disciplines amid the boom of next-generation sequencing, the manuscript also highlights the need to discover novel taxa, understand new physiological processes and pathways, and cultivation and characterization of novel taxa. In addition, the manuscript critically highlights major translational gaps, such as the limited cultivation of underrepresented microbial taxa, poor physiological validation of hypotheses emerging from omics-based data, inadequate exploration of anaerobes, archaea, fungi, cyanobacteria, and protozoa, and limited understanding of the functionality of complex microbiomes. It also highlights the need for improved microbial biobanking for future exploration. The article further emphasizes that strengthening multidisciplinary research and developing culture-based microbial resources will be crucial to translating microbial diversity into scalable solutions for a sustainable future.",
       "authors": [
-        "Prerna Nair",
-        "Minoo Partovi Nasr",
-        "Jana Schwarzerová",
-        "Darina Čejková",
-        "Hana Kryštofová",
-        "Francesco Merolla",
-        "Gennaro Ilardi",
-        "Matouš Hrdinka",
-        "Claretta Bianchi"
+        "Ramesh Chander Kuhad",
+        "Om Prakash",
+        "Soumyajit Chandra",
+        "Soumya Pandit",
+        "Santosh Kumar Mishra",
+        "Subhasree Ray"
       ],
-      "journal": "Journal of Translational Medicine",
+      "journal": "Indian Journal of Microbiology",
       "published_date": "2026-11-29",
-      "source_url": "https://doi.org/10.1186/s12967-026-09244-1",
+      "source_url": "https://doi.org/10.1007/s12088-026-01595-z",
       "source_adapter": "crossref",
-      "doi": "10.1186/s12967-026-09244-1",
+      "doi": "10.1007/s12088-026-01595-z",
       "pmid": null,
       "pmcid": null,
       "research_type": "original-research",
@@ -128,7 +130,7 @@
       "license": "CC BY 4.0",
       "is_open_access": true,
       "category": "microbiology",
-      "study_model": "multi-study",
+      "study_model": "computational",
       "is_biological": true,
       "allow_media_reuse": true,
       "article_body_excerpt": "",
@@ -138,113 +140,39 @@
       }
     },
     {
-      "title": "Direct lineage conversion of postnatal mouse cortical astrocytes to oligodendrocyte lineage cells.",
-      "abstract": "Oligodendrocyte lineage cells (OLCs) are lost in many central nervous system (CNS) diseases. Here, we investigate the generation of new OLCs via ectopic expression of Sox10 , Olig2, or Nkx6.2 in mouse postnatal astrocytes. Using stringent analyses, including Aldh1l1-astrocyte fate mapping and live-cell imaging, we confirm that Sox10 and Olig2 , but not Nkx6.2 , convert Aldh1l1 pos astrocytes to induced OLCs (iOLCs). With single-cell RNA sequencing (scRNA-seq), we uncover the molecular signatures of iOLCs. Transcriptomic analysis of Sox10 - and control cultures over time reveals a clear trajectory from astrocytes to iOLCs. Finally, perturbation models CellOracle and Fatecode support the idea that Sox10 drives cells toward a terminal iOLC fate. Altogether, this multidimensional analysis shows bona fide conversion of astrocytes to iOLCs using Sox10 or Olig2 and provides a foundation for astrocyte direct lineage reprogramming (DLR) strategies to promote OLC repair.",
+      "title": "Bacterial DNA Signals Across Multiple Intra-articular Compartments in Osteoarthritic Knees: A Feasibility Study.",
+      "abstract": "ObjectiveThe study aimed to assess the feasibility of microbial profiling across different intra-articular knee tissues using next-generation sequencing (NGS) and to characterize bacterial DNA signatures across joint compartments.MethodsKnee samples were collected from patients with osteoarthritis undergoing arthroplasty at Humanitas Research Hospital, Milan, Italy. Synovial fluid (SF), synovial tissue (ST), cartilage (CT), and Hoffa's fat pad (HP) were collected intraoperatively. Following DNA extraction and amplification, sequencing was performed targeting the 16S rRNA gene (V3-V4 regions). Contamination was assessed using prevalence-based filtering and the decontam approach. Alpha- and beta-diversity indices were calculated. Differences of alpha-diversity were evaluated using Welch's t-test, while beta diversity was assessed using PERMANOVA (999 permutations), reporting R 2 effect sizes.ResultsSamples from 10 patients were analyzed (mean age 61.6 years). Bacterial DNA was detected in all tissues; however, SF yielded insufficient DNA for sequencing and was excluded. No significant differences in alpha-diversity were observed. Beta-diversity analysis showed differences between CT and ST (e.g., Bray-Curtis: R 2 = 0.15, padj= 0.006), and between CT and HP (R 2 = 0.11, padj = 0.006), while ST and HP did not differ. CT samples exhibited a more consistent microbial DNA profile, whereas ST and HP showed greater variability. Given the limited sample size, these findings should be considered as exploratory.ConclusionsBacterial DNA signatures were detectable in intra-articular knee tissues, with compartment-specific differences. Cartilage emerged as a more reproducible substrate for microbial profiling in this low-biomass setting. Findings are methodological and hypothesis-generating rather than indicative of resident microbiota.",
       "authors": [
-        "Bajohr J",
-        "Scott EY",
-        "Olfat A",
-        "Sadria M",
-        "Lee K",
-        "Fahim M",
-        "Taha HT",
-        "Lozano Casasbuenas D",
-        "Derham A",
-        "Yuzwa SA",
-        "Bader GD",
-        "Faiz M."
+        "Bonanzinga T",
+        "Bertolino L",
+        "Gatti A",
+        "Pozzi C",
+        "Braga D",
+        "Rescigno M",
+        "Volpi P",
+        "Loppini M",
+        "Arnaldi E."
       ],
-      "journal": "eLife",
+      "journal": "Cartilage",
       "published_date": "2026-11-27",
-      "source_url": "https://doi.org/10.7554/elife.98632",
+      "source_url": "https://doi.org/10.1177/19476035261486716",
       "source_adapter": "europe_pmc",
-      "doi": "10.7554/elife.98632",
-      "pmid": "43102316",
-      "pmcid": "PMC13814386",
+      "doi": "10.1177/19476035261486716",
+      "pmid": "43103411",
+      "pmcid": "PMC13814892",
       "research_type": "original-research",
       "peer_reviewed": true,
       "publication_status": "peer-reviewed",
-      "license": "CC BY 4.0",
+      "license": "cc by-nc",
       "is_open_access": true,
-      "category": "genetics-genomics",
+      "category": "microbiology",
       "study_model": "computational",
       "is_biological": true,
-      "allow_media_reuse": true,
+      "allow_media_reuse": false,
       "article_body_excerpt": "",
       "provenance": {
         "source": "Europe PMC",
-        "id": "43102316"
-      }
-    },
-    {
-      "title": "Investigation of disease-relevant lysine acetylation sites in α-synuclein enabled by non-canonical amino acid mutagenesis.",
-      "abstract": "Aggregates of α-synuclein (αS) are hallmarks of synucleinopathies, including Parkinson's disease (PD) and multiple system atrophy (MSA). We have recently shown that αS lysine acetylation in the soluble monomer pool varies between healthy controls, PD, and MSA patients. We used non-canonical amino acid mutagenesis to express and purify all 12 currently known disease-relevant variants of αS and studied their binding to membranes, as well as their aggregation propensities. We found that acetylation of lysine 12, 43, and 80 had particularly strong effects. To understand the implications for acetylation of monomeric αS found in healthy cells, we performed nuclear magnetic resonance experiments to study protein conformation and fluorescence correlation spectroscopy experiments to quantify lipid binding. We also investigated the effects of acetylation at lysine 12, 43, and 80 on fibril seeding in neurons. Collectively, our biochemical and cell biological investigations indicated that acetylation of K 80 could inhibit aggregation without conferring negative effects on monomer function in healthy cells. Therefore, we studied the structures of fibrils with K 80 acetylation through cryo-electron microscopy to uncover the structural basis for these effects. Finally, we identified inhibition of HDAC8 as a way of potentially increasing acetylation at K 80 and other inhibitory sites for therapeutic benefit.",
-      "authors": [
-        "Shimogawa M",
-        "Li MH",
-        "Park GSH",
-        "Ramirez J",
-        "Lee HS",
-        "Watson P",
-        "Sharma S",
-        "Lin Z",
-        "Peng C",
-        "Man-Yee Lee V",
-        "Garcia BA",
-        "Christianson DW",
-        "Rhoades E",
-        "Eliezer D",
-        "Petersson EJ."
-      ],
-      "journal": "eLife",
-      "published_date": "2026-11-27",
-      "source_url": "https://doi.org/10.7554/elife.109043",
-      "source_adapter": "europe_pmc",
-      "doi": "10.7554/elife.109043",
-      "pmid": "43100075",
-      "pmcid": "PMC13814389",
-      "research_type": "original-research",
-      "peer_reviewed": true,
-      "publication_status": "peer-reviewed",
-      "license": "CC BY 4.0",
-      "is_open_access": true,
-      "category": "biomedical-science",
-      "study_model": "multi-study",
-      "is_biological": true,
-      "allow_media_reuse": true,
-      "article_body_excerpt": "",
-      "provenance": {
-        "source": "Europe PMC",
-        "id": "43100075"
-      }
-    },
-    {
-      "title": "Sensitivity of Landscape Genomic Outlier Detection to Outbreak Dynamics.",
-      "abstract": "Landscape genomics aims to link patterns of genetic variation to environmental heterogeneity and is widely used to infer local adaptation in natural populations. These approaches typically assume that genetic patterns are relatively stable through time, an assumption that is unlikely to hold in outbreaking species characterized by rapid changes in population size, connectivity, and spatial extent. During outbreaks, demographic processes can generate spatial structure through expansion and drift, and subsequently erode that structure through increased dispersal and admixture, complicating the detection of adaptive variation. Here, we use a large SNP dataset from the eastern spruce budworm ( Choristoneura fumiferana ) to test how outbreak dynamics affect the identification of putative adaptive loci. We compared outlier loci across multiple time points (2013-2017) using three commonly applied methods (OutFLANK, LFMM, and redundancy analysis-[RDA]). Across methods, the number of detected outliers declined sharply through time, with little overlap in locus identity among years and limited agreement among methods. These results suggest that signals interpreted as local adaptation may be sensitive to demographic context and are often transient, emerging during early stages of expansion and breaking down as connectivity increases and allele frequencies become more homogeneous. Under these conditions, genome-scan approaches can produce unstable or misleading results, often reflecting demographic processes rather than selection. This has direct implications for the use of genomic data in management and monitoring, particularly for native outbreaking and invasive species, where inference of connectivity, dispersal, and adaptive potential is often based on single snapshots of genetic variation.",
-      "authors": [
-        "Fontenelle JP",
-        "James PMA."
-      ],
-      "journal": "Ecology and evolution",
-      "published_date": "2026-11-26",
-      "source_url": "https://doi.org/10.1002/ece3.74794",
-      "source_adapter": "europe_pmc",
-      "doi": "10.1002/ece3.74794",
-      "pmid": "43101851",
-      "pmcid": "PMC13811751",
-      "research_type": "original-research",
-      "peer_reviewed": true,
-      "publication_status": "peer-reviewed",
-      "license": "CC BY 4.0",
-      "is_open_access": true,
-      "category": "genetics-genomics",
-      "study_model": "multi-study",
-      "is_biological": true,
-      "allow_media_reuse": true,
-      "article_body_excerpt": "",
-      "provenance": {
-        "source": "Europe PMC",
-        "id": "43101851"
+        "id": "43103411"
       }
     },
     {
@@ -562,42 +490,6 @@
         "source": "Europe PMC",
         "id": "43084346",
         "journal_homepage": "https://academic.oup.com/ismej",
-        "priority_journal": true
-      }
-    },
-    {
-      "title": "Mitochondrial complex I intermediate assembly factor CIA30 is involved in the senescence and sexual reproduction of Podospora anserina .",
-      "abstract": "The conserved CIA30 protein is a critical assembly factor for mitochondrial respiratory complex I. While its dysfunction in eukaryotes is linked to severe respiratory defects and mitochondrial disease, its specific roles in coordinating fungal life history traits, including the balance between aging and reproduction, remain poorly understood. Here, we investigated the function of the CIA30 ortholog in Podospora anserina . Deletion of Pacia30 resulted in a striking dual phenotype characterized by a remarkably extended lifespan and severely impaired sexual reproduction, whereas complementation largely restored both traits. The Δ Pacia30 mutant survived beyond 21 days, while sexual development was arrested before ascospore formation. Mechanistically, the mutant exhibited reduced accumulation of reactive oxygen species, accompanied by elevated antioxidant enzyme activities. In addition, the lack of PaCIA30 protein altered mitochondrial respiratory chain composition and was associated with reduced cellular NADH and ATP levels, indicating substantial changes in mitochondrial energy metabolism. Proteomic analysis further revealed extensive metabolic and protein homeostasis remodeling in the mutant. Our findings therefore identify PaCIA30 as a previously unrecognized factor associated with lifespan and sexual development, highlighting mitochondrial complex I assembly as a key link between mitochondrial function, aging, and development in P. anserina . Importance Mitochondrial complex I assembly factors are conserved across eukaryotes, but their impact on life-history traits, such as lifespan and sexual development, remains underexplored. This study reveals that deletion of Pacia30 markedly extends the vegetative lifespan of Podospora anserina while blocking sexual development and preventing the production of mature ascospores. The mutant exhibits reduced ROS accumulation, enhanced antioxidant enzyme activities, and differences in the abundance of proteins associated with energy metabolism, suggesting metabolic adaptation due to the loss of PaCIA30 protein. Our findings establish PaCIA30 as an important determinant of vegetative lifespan and sexual development and highlight the connection between mitochondrial function, redox homeostasis, and fungal development. This work positions P. anserina as a powerful model for dissecting how mitochondrial rewiring can promote longevity at the expense of sexual development, with broader implications for understanding mitochondrial energy reprogramming and aging across eukaryotes.",
-      "authors": [
-        "Wu J",
-        "Nwankwegu AS",
-        "Liu G",
-        "Hongsanan S",
-        "Indeewari De Silva N",
-        "Tang Y",
-        "Xie N."
-      ],
-      "journal": "Applied and Environmental Microbiology",
-      "published_date": "2026-11-25",
-      "source_url": "https://doi.org/10.1128/aem.01720-26",
-      "source_adapter": "priority_journals",
-      "doi": "10.1128/aem.01720-26",
-      "pmid": "43082141",
-      "pmcid": null,
-      "research_type": "original-research",
-      "peer_reviewed": true,
-      "publication_status": "peer-reviewed",
-      "license": "Unknown",
-      "is_open_access": false,
-      "category": "microbiology",
-      "study_model": "multi-study",
-      "is_biological": true,
-      "allow_media_reuse": false,
-      "article_body_excerpt": "",
-      "provenance": {
-        "source": "Europe PMC",
-        "id": "43082141",
-        "journal_homepage": "https://journals.asm.org/journal/aem",
         "priority_journal": true
       }
     },
